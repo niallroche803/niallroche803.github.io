@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niall Roche – Projects</title>
+<meta name="description" content="Projects by Niall Roche, a final-year MSc Artificial Intelligence and Machine Learning student at the University of Limerick: ML pipelines on AWS, Spring Boot microservices, and research on model robustness and cost.">
+<meta name="author" content="Niall Roche">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Niall Roche – Projects">
+<meta property="og:description" content="Projects by Niall Roche, a final-year MSc Artificial Intelligence and Machine Learning student at the University of Limerick: ML pipelines on AWS, Spring Boot microservices, and research on model robustness and cost.">
+<meta property="og:url" content="https://niallroche803.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://niallroche803.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23005335'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='white'%3ENR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#ffffff;--ink:#1f2421;--soft:#5b625d;--rule:#d9ddd9;--green:#005335;--track:#e7ece8}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--paper:light-dark(#ffffff,#161a19);--ink:light-dark(#1f2421,#e7e9e6);--soft:light-dark(#5b625d,#a3aaa5);--rule:light-dark(#d9ddd9,#2e3431);--green:light-dark(#005335,#5fbf8f);--track:light-dark(#e7ece8,#252b28)}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.62 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+.page{max-width:1080px;margin:0 auto;padding:0 clamp(18px,5vw,48px)}
+html{scroll-padding-top:24px}
+p{margin:0 0 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:clamp(48px,9vw,104px) 0 clamp(28px,5vw,48px);border-bottom:1px solid var(--ink)}
+header h1{font-size:clamp(48px,9vw,92px);font-weight:500;letter-spacing:-.015em;line-height:.95}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:clamp(22px,4vw,36px)}
+.intro p{font-size:18px;max-width:36em}
+.contact{list-style:none;margin:0;padding:0;font-size:15.5px}
+.contact li{padding:7px 0;border-top:1px solid var(--rule)}
+.contact li:last-child{border-bottom:1px solid var(--rule)}
+.contact span{display:inline-block;width:5.5em;color:var(--soft)}
+@media(max-width:760px){.intro{grid-template-columns:1fr}}
+</style>
+<div class="page">
+<header>
+  <h1>Niall Roche</h1>
+  <div class="intro">
+    <div>
+      <p>I'm in the final year of the University of Limerick's integrated MSc in Artificial Intelligence and Machine Learning, finishing in May 2027. During my degree I completed three software engineering internship terms at Ericsson, working on a core network monitoring platform.</p>
+      <p>This page collects my projects, with what I built and what the results showed.</p>
+    </div>
+    <ul class="contact">
+      <li><span>Email</span><a id="mail" href="https://www.linkedin.com/in/niallroche803/">message me on LinkedIn</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/niallroche803/">niallroche803</a></li>
+      <li><span>GitHub</span><a href="https://github.com/niallroche803">niallroche803</a></li>
+      <li><span>CV</span><a href="Niall_Roche_CV.pdf">Download as PDF</a></li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;padding:20px 0 8px;margin:0;list-style:none}
+.contents a{display:block;padding:10px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.contents a:hover b{text-decoration:underline;text-decoration-color:var(--green)}
+.contents b{font-weight:600}
+.contents .yr{white-space:nowrap}
+.contents small{display:block;color:var(--soft);font-size:14.5px}
+</style>
+<nav aria-label="Contents">
+  <ol class="contents">
+    <li><a href="#defect-detection"><b>Defect detection on AWS</b><small>Solo module project, 2026</small></a></li>
+    <li><a href="#prescriptions"><b>Prescription tracking platform</b><small>Group module project, 2026</small></a></li>
+    <li><a href="#dissertation"><b>MSc dissertation</b><small>Research project (in progress) <span class="yr">2026–2027</span></small></a></li>
+    <li><a href="#research"><b>Research</b><small>Conference poster and scoping review, <span class="yr">2025–2026</span></small></a></li>
+    <li><a href="#coursework"><b>Smaller projects</b><small>Three module assignments, <span class="yr">2025–2026</span></small></a></li>
+    <li><a href="#experience"><b>Ericsson</b><small>Internship (three terms), <span class="yr">2024–2026</span></small></a></li>
+  </ol>
+</nav>
+
+<style>
+.entry{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,4vw,48px);padding:clamp(36px,6vw,60px) 0;border-bottom:1px solid var(--rule)}
+.rail{font-size:14.5px;color:var(--soft);line-height:1.5}
+.rail div{margin-bottom:6px}
+.rail .when{color:var(--ink);font-weight:500}
+.entry h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:14px}
+.lead{font-size:18.5px;line-height:1.5;margin-bottom:20px;max-width:38em}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px)}
+.body.one{grid-template-columns:1fr}
+ul.pts{margin:0;padding-left:1.1em}
+ul.pts li{margin-bottom:9px}
+ul.pts li::marker{color:var(--soft)}
+.seq{font-size:15px;color:var(--soft);margin:-6px 0 22px}
+.seq b{color:var(--ink);font-weight:500}
+h3{font-size:21px;margin:0 0 10px}
+.fig{border-top:2px solid var(--ink);padding-top:12px}
+.fig h3{font:600 14.5px/1.4 "IBM Plex Sans",sans-serif;margin:0 0 12px}
+.fig + .fig{margin-top:26px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin-bottom:11px;font-size:15px}
+.row b{font-weight:600;font-variant-numeric:tabular-nums}
+.row .bar{grid-column:1/-1;height:6px;background:var(--track)}
+.row .bar i{display:block;height:100%;background:var(--soft)}
+.row.key b{color:var(--green)}.row.key .bar i{background:var(--green)}
+.note{font-size:14.5px;color:var(--soft);margin-top:14px}
+.more{margin-top:18px;font-weight:500}
+@media(max-width:760px){.entry{grid-template-columns:1fr;gap:14px}.rail{display:flex;flex-wrap:wrap;gap:4px 18px}.rail div{margin:0}.body{grid-template-columns:1fr}}
+</style>
+
+<main>
+<article class="entry" id="defect-detection">
+  <div class="rail">
+    <div class="when">Mar – Apr 2026</div>
+    <div>CS5024 Theory and Practice of Advanced AI Ecosystems</div>
+    <div>Solo project</div>
+    <div>PyTorch, SageMaker, Lambda, API Gateway, DynamoDB, SNS, CloudWatch</div>
+  </div>
+  <div>
+    <h2>Automated visual defect detection on AWS</h2>
+    <p class="lead">A custom ResNet-18 classifier missed 1 of 15 defective bottles, against 4 of 15 for Amazon Rekognition Custom Labels, and runs in an event-driven pipeline that alerts operators when it finds a defect.</p>
+    <p class="seq"><b>Pipeline:</b> REST API → Lambda stores the image in S3 → S3 event triggers inference on a SageMaker endpoint → result logged to DynamoDB, alert sent through SNS</p>
+    <div class="body">
+      <div>
+        <div class="fig">
+          <h3>Results on the MVTec AD bottle test set (20 normal, 15 defective)</h3>
+          <div id="awsBars"></div>
+        </div>
+      </div>
+      <div>
+        <ul class="pts">
+          <li>Trained ResNet-18 with ImageNet transfer learning on SageMaker in 8.2 minutes, against 35.8 for Rekognition, using weighted oversampling and augmentation for a 4:1 class imbalance.</li>
+          <li>Added operational monitoring: a CloudWatch dashboard for Lambda invocations, error rate and endpoint latency, CloudTrail audit logging and an AWS Budgets cost alert.</li>
+          <li>Reviewed the design against the six pillars of the AWS Well-Architected Framework and planned fixes for the high-risk issues: VPC isolation, multi-AZ endpoints and a CI/CD retraining pipeline.</li>
+        </ul>
+        <p class="more"><a href="aws-defect-detection-writeup.pdf">Read the write-up (PDF)</a></p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="entry" id="prescriptions">
+  <div class="rail">
+    <div class="when">Spring 2026</div>
+    <div>CS4135 Software Architectures</div>
+    <div>Team of 4; I owned the prescription service and its frontend</div>
+    <div>Java 21, Spring Boot, PostgreSQL, React, Docker Compose</div>
+  </div>
+  <div>
+    <h2>Prescription tracking platform</h2>
+    <p class="lead">A microservices platform where doctors send electronic prescriptions to pharmacies and patients are notified as each one moves through processing.</p>
+    <p class="seq"><b>Request flow:</b> login → API gateway checks the token → prescription service → message queue → pharmacy intake → patient notification</p>
+    <div class="body">
+      <ul class="pts">
+        <li>Built the prescription microservice in Spring Boot: REST endpoints for doctors to create prescriptions, check their status and manage their profile, in a controller, service and repository structure.</li>
+        <li>Stored data in PostgreSQL with Flyway schema migrations, and published a prescription-created event to a message queue for the pharmacy and notification services.</li>
+      </ul>
+      <div>
+        <ul class="pts">
+          <li>Wrote 16 tests, all passing: MockMvc security tests (401 without credentials, 403 for the wrong role, 400 for invalid input) and service-layer tests with the queue mocked.</li>
+          <li>Built the doctor dashboard in React and documented the service's build, configuration and tests for the team.</li>
+        </ul>
+        <p class="more"><a href="https://github.com/ShaneHanley/CS4135-Project">Team repository on GitHub</a></p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="entry" id="dissertation">
+  <div class="rail">
+    <div class="when">Sep 2026 – Apr 2027</div>
+    <div>In progress</div>
+    <div>MSc dissertation, supervised by Dr Nikola Nikolov</div>
+    <div>PyTorch, Anomalib, PatchCore, MVTec AD 2, ONNX Runtime, C++</div>
+  </div>
+  <div>
+    <h2>Robustness and model size in industrial anomaly detection</h2>
+    <p class="lead">Do larger backbones make an anomaly detector more robust when the lighting on a production line changes, and is any gain worth the extra compute?</p>
+    <div class="body">
+      <div>
+        <h3>Robustness</h3>
+        <ul class="pts">
+          <li>Robustness is measured as the drop in image AUROC from regular to shifted lighting, set against each backbone's accuracy under regular lighting.</li>
+          <li>A review of 23 studies found none that varies backbone size within one method under real lighting change and reports the cost of each backbone. The project presentation was graded 92%.</li>
+          <li>A pilot comparing ResNet-18 and WideResNet-50-2 across 6 lighting conditions, with 95% bootstrap confidence intervals, was inconclusive: one category gives only 4 normal images per condition. The main study was redesigned around that.</li>
+          <li>Main study, from January 2027: 4 ResNet backbones with the same pretrained weights, 8 product categories and 2 resolutions, 256 model fits on an NVIDIA H100, with the main comparison and tests fixed before any test result is seen.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cost on an Arm CPU, completed November 2026</h3>
+        <p>On a GPU both models took about the same time per image (176 and 169 ms), which hid the cost, so I timed them on an Arm Neoverse-V1 CPU (AWS Graviton3), a stand-in for the CPUs used in edge computing.</p>
+        <div class="fig">
+          <h3>Median time per image, 4 threads, PyTorch</h3>
+          <div id="latBars"></div>
+        </div>
+        <div class="fig">
+          <h3>Peak process memory, Python and C++</h3>
+          <div id="memBars"></div>
+        </div>
+        <ul class="pts" style="margin-top:18px">
+          <li>Exported both models to PyTorch and ONNX and checked that the ONNX scores matched PyTorch to 4 decimal places.</li>
+          <li>Built and ran a C++ benchmark program using the ONNX Runtime API, timing both runtimes at 1 and 4 threads: batch size 1, warm-up runs, then the median of 342 timings, with the 90th percentile within 2% of it.</li>
+          <li>C++ was no faster, level with PyTorch for ResNet-18 and about 12% slower for WideResNet-50-2. The saving was in memory.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="entry" id="research">
+  <div class="rail">
+    <div class="when">2025 – 2026</div>
+    <div>Research outputs from my degree</div>
+  </div>
+  <div>
+    <h2>Research</h2>
+    <div class="body">
+      <div>
+        <h3>Lung cancer image classification with advanced data augmentation</h3>
+        <p class="note" style="margin:0 0 10px">Conference poster at BEACON 2025, University of Limerick. Co-authored with four classmates and two UL researchers.</p>
+        <ul class="pts">
+          <li>Classified lung CT scans (IQ-OTHNCCD dataset) as benign, malignant or normal with a MobileNetV2 transfer learning model, tuned with Hyperband.</li>
+          <li>Generated extra training images for the smaller classes with FGSM adversarial samples, neural style transfer and a variational autoencoder.</li>
+          <li>On the test set it recognised 84 of 85 malignant and all 63 normal scans, but only 6 of 18 benign scans, most of which it mistook for normal. Grad-CAM and SHAP showed which regions drove each prediction.</li>
+        </ul>
+        <p class="more"><a href="beacon-2025-poster.pdf">View the poster (PDF)</a></p>
+      </div>
+      <div>
+        <h3>Scoping review of AI and model-driven code generation for microservices</h3>
+        <p class="note" style="margin:0 0 10px">CS6421 AI Research Frontiers. Solo, following PRISMA-ScR.</p>
+        <ul class="pts">
+          <li>Asked how far traditional model-driven engineering turns business workflow models into deployed microservices, and what AI, including large language models, adds.</li>
+          <li>Screened 1,344 records from academic databases and grey literature in two searches and included 18 studies.</li>
+          <li>Found that AI helps around the classical pipeline, for example by identifying services and choosing transformation rules, while LLM-based generators start from text, rarely compare themselves with traditional generators and seldom measure whether the generated code deploys.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="entry" id="coursework">
+  <div class="rail">
+    <div class="when">2025 – 2026</div>
+    <div>Module assignments</div>
+  </div>
+  <div>
+    <h2>Smaller projects</h2>
+    <div class="body one" style="gap:22px">
+      <div>
+        <h3>Traffic sign recognition with CNNs</h3>
+        <p>CS4287 Neural Computing, in a pair, with Keras. Compared VGG16, ResNet50 and MobileNetV2 with ImageNet transfer learning on 43 classes of German traffic signs, balancing the classes with augmentation. I led the initial training, the Hyperband tuning and the final evaluation: 96.4% mean cross-validation accuracy and 93.75% on the test set.</p>
+      </div>
+      <div>
+        <h3>Deep Q-Network for Mountain Car</h3>
+        <p>CS4287 Neural Computing, in a pair, with PyTorch and Gymnasium. Implemented a DQN agent with an experience replay buffer and a target network, trained it to drive an underpowered car out of a valley, and analysed improvements such as Double DQN.</p>
+      </div>
+      <div>
+        <h3>Clustering Spotify tracks</h3>
+        <p>CS4168 Data Mining, my part of a group project, with scikit-learn. Clustered 2,000 tracks by their audio features using preprocessing pipelines, chose the number of k-means clusters with the elbow method and other checks, and compared the clusters with genre.</p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="entry" id="experience">
+  <div class="rail">
+    <div class="when">May 2024 – Jan 2025</div>
+    <div class="when">May – Aug 2025</div>
+    <div class="when">May – Aug 2026</div>
+    <div>Ericsson, Athlone</div>
+  </div>
+  <div>
+    <h2>Software engineer intern, Ericsson</h2>
+    <p class="lead">I worked on the Core Network Operations Manager, a monitoring platform for core telecom networks, across its Kubernetes and VM-based versions, and was rehired for two further terms after my co-op placement.</p>
+    <div class="body">
+      <ul class="pts">
+        <li>Delivered KPIs end to end across 3 epics for Tier-1 operators: ingestion logic, GUI support in 3 applications and simulator updates.</li>
+        <li>Diagnosed and fixed customer-reported and internal bugs across 3 microservices.</li>
+        <li>Ran 7 release and regression testing cycles before customer delivery.</li>
+      </ul>
+      <ul class="pts">
+        <li>Remediated CVEs up to critical severity across Python and JavaScript microservices.</li>
+        <li>Wrote guides for KPI, simulator and CI/CD test changes, and presented the KPI process to more than 15 engineers.</li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<style>
+.skills{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,4vw,48px);padding:clamp(36px,6vw,60px) 0}
+.skills dl{margin:0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 20px}
+.skills dt{color:var(--soft)}
+.skills dd{margin:0}
+footer{padding:24px 0 40px;border-top:1px solid var(--ink);color:var(--soft);font-size:14.5px}
+@media(max-width:760px){.skills{grid-template-columns:1fr;gap:14px}.skills dl{grid-template-columns:1fr;gap:0}.skills dd{margin-bottom:10px}}
+</style>
+<section class="skills" id="skills" aria-labelledby="skills-h">
+  <div class="rail"></div>
+  <div>
+    <h2 id="skills-h" style="font-size:clamp(28px,3.6vw,38px);margin-bottom:18px">Skills</h2>
+    <dl id="skills-list"></dl>
+  </div>
+</section>
+</main>
+
+<footer>Niall Roche, University of Limerick</footer>
+</div>
+
+<script>
+{
+  const m = document.getElementById('mail');
+  if (m) {
+    const addr = ['niall.roche03', ['hotmail', 'com'].join('.')].join('@');
+    m.textContent = addr;
+    m.href = 'mailto:' + addr;
+  }
+
+  const row = (label, value, pct, key) =>
+    `<div class="row${key ? ' key' : ''}"><span>${label}</span><b>${value}</b><div class="bar"><i style="width:${pct}%"></i></div></div>`;
+
+  document.getElementById('awsBars').innerHTML = [
+    row('Accuracy, ResNet-18', '97%', 97, true),
+    row('Accuracy, Rekognition', '89%', 89),
+    row('Defect recall, ResNet-18', '0.93', 93, true),
+    row('Defect recall, Rekognition', '0.73', 73)
+  ].join('');
+
+  document.getElementById('latBars').innerHTML = [
+    row('ResNet-18', '97 ms', 97 / 387 * 100),
+    row('WideResNet-50-2', '387 ms', 100, true)
+  ].join('');
+
+  document.getElementById('memBars').innerHTML = [
+    ['ResNet-18, Python', 900, false], ['ResNet-18, C++', 450, true],
+    ['WideResNet-50-2, Python', 1090, false], ['WideResNet-50-2, C++', 730, true]
+  ].map(([l, v, k]) => row(l, 'about ' + v.toLocaleString('en-IE') + ' MB', v / 1100 * 100, k)).join('');
+
+  document.getElementById('skills-list').innerHTML = [
+    ['Languages', 'Python, Java, JavaScript, SQL, C, C++, R, Julia, C#, HTML and CSS'],
+    ['ML and data', 'PyTorch, Anomalib, ONNX Runtime, scikit-learn, pandas, NumPy, Matplotlib'],
+    ['Backend', 'Spring Boot, PostgreSQL, REST APIs, React, Node.js'],
+    ['Cloud', 'AWS: EC2, SageMaker, Lambda, API Gateway, S3, DynamoDB, SNS, Rekognition, CloudWatch'],
+    ['Tools', 'Git, Gerrit, Docker, Kubernetes, Linux, Jira, VS Code, PyCharm, IntelliJ'],
+    ['AI tools', 'Claude Code, Kiro'],
+    ['Certifications', 'AWS Academy Cloud Foundations, AWS Academy Machine Learning Foundations']
+  ].map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('');
+}
+</script>
+</body>
+</html>
